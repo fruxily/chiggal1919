@@ -1,0 +1,49 @@
+-- ts file was generated at discord.gg/25ms
+
+local fenv = getfenv()
+local _call8 = game:GetService('UserInputService')
+local _LocalPlayer11 = game:GetService('Players').LocalPlayer
+
+fenv.AutoMacroVariables = {
+    Players = game:GetService('Players'),
+    LocalPlayer = _LocalPlayer11,
+    RunService = game:GetService('RunService'),
+    MacroDelay = 0,
+    MacroOn = false,
+    UserInputService = _call8,
+}
+fenv.IsBlacklisted = function(...)
+    local _12_vararg1 = ...
+    local _ = _12_vararg1.Name
+
+    _12_vararg1.Name:lower()
+
+    local _ = genv.Ricks_AutoMacro
+
+    error("line 3: attempt to index nil with 'Tool Blacklist'")
+end
+fenv.EquipEmoteAndTool = function(...)
+    _LocalPlayer11.Character:FindFirstChildOfClass('Humanoid'):PlayEmoteAndGetAnimTrackById(15610015346)
+    task.wait(0.25)
+
+    local _ = _LocalPlayer11.Backpack
+    local _ = genv.Ricks_AutoMacro
+
+    error("line 3: attempt to index nil with 'Use Knife'")
+end
+fenv.StartMacro = function(...)
+    _LocalPlayer11.Character:FindFirstChildOfClass('Humanoid'):PlayEmoteAndGetAnimTrackById(15610015346)
+    task.wait(0.25)
+
+    local _ = _LocalPlayer11.Backpack
+    local _ = genv.Ricks_AutoMacro
+
+    error("line 3: attempt to index nil with 'Use Knife'")
+end
+fenv.StopMacro = function(...) end
+
+_call8.InputBegan:Connect(function(...) end)
+
+local _ = genv.Ricks_AutoMacro
+
+error("line 3: attempt to index nil with 'Enabled'")
